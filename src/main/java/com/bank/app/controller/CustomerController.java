@@ -16,7 +16,7 @@ public class CustomerController {
         this.customerService = customerService;
     }
 
-    @PostMapping()
+    @PostMapping
     public ResponseEntity<Customer> createCustomer(@RequestBody Customer customer){
         return ResponseEntity.ok(customerService.createCustomer(customer));
     }

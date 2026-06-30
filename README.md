@@ -1,5 +1,5 @@
 
-# CURL Requests
+# CURD Requests
 
 ### 1. Create a Customer
 
